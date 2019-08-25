@@ -7,13 +7,13 @@ This section includes tips for solving common [Linux](https://en.wikipedia.org/w
 If you see any issues like this arise:
 
 ```
-bash: ./arxiv_as_a_newspaper.py: Permission denied
+bash: ./swing_dance_scores.py: Permission denied
 ```
 
-Try running this command from a directory that sees `arxiv_as_a_newspaper.py`:
+Try running this command from a directory that sees `swing_dance_scores.py`:
 
 ```
-chmod +x arxiv_as_a_newspaper.py
+chmod +x swing_dance_scores.py
 ```
 
 See also these resources on [chmod](https://en.wikipedia.org/wiki/Chmod):

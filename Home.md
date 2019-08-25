@@ -1,4 +1,4 @@
-Welcome to the swing_dance_scores wiki!
+Welcome to the [swing_dance_scores](https://github.com/paul-tqh-nguyen/swing_dance_scores) wiki!
 
 Please see our [README](https://github.com/paul-tqh-nguyen/swing_dance_scores/blob/master/README.md).
 
